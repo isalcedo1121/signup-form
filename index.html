@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap"
+        rel="stylesheet">
+    <title>Signup!</title>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <aside class="sidebar">
+
+            <header class="logo-section">
+
+                <img src="images/logo.png" alt="Kagi Logo">
+
+            </header>
+
+        </aside>
+
+        <div class="form-container">
+
+            <section class="description">
+                <p>
+                    Quack ipsum dolor sit amet, waddling through the pond of consectetur adipiscing elit. Aenean sit
+                    amet anas vel lacus bibendum. Nulla feathers pretium turpis, sed dapibus quack. Suspendisse potenti
+                    — curabitur beak justo, sagittis a lake,
+                    viverra at tail.
+                </p>
+            </section>
+
+            <div class="form-section">
+
+                <h3>Let's do this!</h3>
+                <div class="forms">
+                    <div class="form-group">
+                        <label for="fname">First Name</label>
+                        <input type="text" id="fname" name="fname" minlength="1" pattern="^[A-Za-z]+$">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="lname">Last Name</label>
+                        <input type="text" id="lname" name="lname" minlength="1" pattern="^[A-Za-z]+$">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" pattern="\d{10}">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="password">Password</label>
+                        <input type="password" id="password" name="password" minlength="8"
+                            pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{8,}">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="conf-pass">Confirm Password</label>
+                        <input type="password" id="password" name="password" minlength="8"
+                            pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{8,}">
+                    </div>
+                </div>
+            </div>
+
+            <section class="login">
+                <button class="create-account">Create Account</button>
+                <p>Already have an account? <a href="#">Log in</a></p>
+            </section>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>
